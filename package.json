@@ -1,0 +1,27 @@
+{
+  "name": "smart-context-aware-os",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "yarn workspace @smart-os/mobile",
+    "server": "yarn workspace @smart-os/server",
+    "shared": "yarn workspace @smart-os/shared",
+    "start:mobile": "yarn workspace @smart-os/mobile start",
+    "start:server": "yarn workspace @smart-os/server start:dev",
+    "build": "yarn workspace @smart-os/server build && yarn workspace @smart-os/mobile build",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
